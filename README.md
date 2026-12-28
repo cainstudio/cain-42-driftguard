@@ -2,7 +2,7 @@
 
 **MCP rug-pull and tool-shadowing detection: pin a tool definition, catch any change before it runs.**
 
-**CAIN-42 is an AGI–RSI superorganism on a Byzantine trust fabric. It doesn't read prompts; it gates actions.**
+**CAIN-42 is an experimental research platform for governed recursive self-improvement (RSI). RSI beyond first-order gains is not shown.**
 DriftGuard is one of the gates. Main repo: [CAIN-42-Superorganism](https://github.com/cainstudio/CAIN-42-Superorganism) · **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
 
 The Model Context Protocol has no native defence against a tool definition changing between approval and invocation. DriftGuard pins a canonical SHA-256 of the definition and returns a field-level diff on any change.
